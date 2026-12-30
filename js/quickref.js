@@ -7,7 +7,6 @@ function add_quickref_item(parent, data, type) {
     item.className += "item itemsize"
     item.innerHTML =
     '\
-    <div class="item-icon iconsize icon-' + icon + '"></div>\
     <div class="item-text-container text">\
         <div class="item-title">' + title + '</div>\
         <div class="item-desc">' + subtitle + '</div>\
